@@ -26,10 +26,8 @@ export default function AddItemPage() {
     setLoading(true);
 
     try {
-      const baseUrl =
-        process.env.NEXT_PUBLIC_API_URL ||
-        'https://start-with-next-js.vercel.app';
-      await axios.post(`${baseUrl}/api/items`, formData);
+      const baseUrl = 'https://start-with-next-js-backend.vercel.app';
+      await axios.post(`${baseUrl}/items`, formData);
       toast.success('New masterpiece added to collection! 🏺');
 
       setTimeout(() => {

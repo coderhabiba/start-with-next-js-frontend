@@ -3,9 +3,8 @@ import { ShoppingCart, Eye, Sparkles } from 'lucide-react';
 
 async function getItems() {
   //
-  const baseUrl =
-    process.env.NEXT_PUBLIC_API_URL || 'https://start-with-next-js.vercel.app';
-  const res = await fetch(`${baseUrl}/api/items`, {
+  const baseUrl = 'https://start-with-next-js-backend.vercel.app';
+  const res = await fetch(`${baseUrl}/items`, {
     cache: 'no-store',
     headers: {
       'Content-Type': 'application/json',

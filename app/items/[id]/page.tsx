@@ -2,9 +2,8 @@ import { ArrowLeft, ShoppingBag} from 'lucide-react';
 import Link from 'next/link';
 
 async function getItem(id: string) {
-  const baseUrl =
-    process.env.NEXT_PUBLIC_API_URL || 'https://start-with-next-js.vercel.app';
-  const res = await fetch(`${baseUrl}/api/items/${id}`, { cache: 'no-store' });
+  const baseUrl = 'https://start-with-next-js-backend.vercel.app';
+  const res = await fetch(`${baseUrl}/items/${id}`, { cache: 'no-store' });
   if (!res.ok) return null;
   return res.json();
 }
